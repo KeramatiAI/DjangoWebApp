@@ -1,8 +1,10 @@
 from django.shortcuts import render
+from django.template.context_processors import request
+
 
 # Create your views here.
 def index(reguest):
-    pass
+    return render(request,'blog/index.html')
 
 def posts(request):
     pass
