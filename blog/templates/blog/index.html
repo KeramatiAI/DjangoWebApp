@@ -11,80 +11,22 @@
 {% endblock %}
 
 {% block content %}
-    <header id="main-navigation">
-        <h1><a href="">My Blog</a></h1>
-        <nav>
-            <a href="">All Posts</a>
-        </nav>
-    </header>
 
     <section id="welcome">
         <header>
-            <img src="{% static 'blog/images/master.png' %}" alt="Toplearn - Author Of This blog">
-            <h2>My Bog Project</h2>
+            <img src="{% static 'blog/images/master.png' %}" alt="KeramatiAI - Author Of This blog">
+            <h2>My Blog</h2>
         </header>
-        <p>به صفحه رسمی وبلاگ من خوش آمدید</p>
+        <p>به وبلاگ من خوش آمدید</p>
     </section>
 
     <section id="latest-posts">
         <h2>Latest Posts</h2>
         <ul>
-            <li>
-                <article class="post">
-                    <a href="">
-                        <img src="{% static 'blog/images/django.png' %}" alt="learning django">
-                        <div class="post__content">
-                            <h3>Learning Django</h3>
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio, dolore dolores
-                                ipsam itaque labore laudantium quo rem similique soluta voluptate?
-                            </p>
-                        </div>
-                    </a>
-                </article>
-            </li>
-             <li>
-                <article class="post">
-                    <a href="">
-                        <img src="{% static 'blog/images/django.png' %}" alt="learning django">
-                        <div class="post__content">
-                            <h3>Learning Django</h3>
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio, dolore dolores
-                                ipsam itaque labore laudantium quo rem similique soluta voluptate?
-                            </p>
-                        </div>
-                    </a>
-                </article>
-            </li>
-             <li>
-                <article class="post">
-                    <a href="">
-                        <img src="{% static 'blog/images/django.png' %}" alt="learning django">
-                        <div class="post__content">
-                            <h3>Learning Django</h3>
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio, dolore dolores
-                                ipsam itaque labore laudantium quo rem similique soluta voluptate?
-                            </p>
-                        </div>
-                    </a>
-                </article>
-            </li>
-             <li>
-                <article class="post">
-                    <a href="">
-                        <img src="{% static 'blog/images/django.png' %}" alt="learning django">
-                        <div class="post__content">
-                            <h3>Learning Django</h3>
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio, dolore dolores
-                                ipsam itaque labore laudantium quo rem similique soluta voluptate?
-                            </p>
-                        </div>
-                    </a>
-                </article>
-             </li>
+            {% include 'blog/includes/post.html' %}
+            {% include 'blog/includes/post.html' %}
+            {% include 'blog/includes/post.html' %}
+            {% include 'blog/includes/post.html' %}
         </ul>
     </section>
 

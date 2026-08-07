@@ -7,7 +7,7 @@ def index(reguest):
     return render(request,'blog/index.html')
 
 def posts(request):
-    pass
+    return render(request,'blog/all-posts.html')
 
 def single_post(request):
     pass
