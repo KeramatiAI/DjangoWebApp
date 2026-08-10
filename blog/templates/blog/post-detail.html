@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block header_reference %}
+    <link rel="stylesheet" href="{% static 'blog/index.css' %}">
+    <link rel="stylesheet" href="{% static 'blog/all-posts.css' %}">
+{% endblock %}
+
+{% block title %}
+    Title of Post
+{% endblock %}
+
+{% block content %}
+
+    <section id="summary">
+        <h2>post title</h2>
+        <article>
+            <img src="{% static 'blog/images/django.png' %}" alt="post image alt">
+            <address>@ Davoud Keramati</address>
+            <div>last updated on
+                <time>July 20th</time>
+            </div>
+        </article>
+    </section>
+    <main>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Blanditiis consectetur quo rem. Ab distinctio
+            dolor, impedit itaque modi nisi repudiandae?</p>
+        <p>Alias consectetur corporis debitis, distinctio eius enim exercitationem ipsam iste maxime, minima molestiae
+            odit porro quae quasi quibusdam quis voluptatum.</p>
+        <p>Eligendi hic in ipsa ipsam libero, non quidem repellendus tenetur vel? Aliquid blanditiis cupiditate iusto
+            minus nemo officiis sint voluptas!</p>
+        <p>Autem beatae consequatur cumque ipsam iure magnam minus nam nulla obcaecati odio, ratione rerum sapiente sunt
+            tempore veniam veritatis voluptatibus.</p>
+        <p>Eius ex exercitationem fuga harum hic incidunt laborum mollitia odio, perspiciatis, qui repellendus sit
+            tempora? Animi cupiditate maxime minima reprehenderit!</p>
+    </main>
+
+{% endblock %}
