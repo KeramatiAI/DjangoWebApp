@@ -12,3 +12,5 @@ def posts(request):
 
 def single_post(request, slug):
     return render(request, 'blog/post-detail.html')
+
+from django.shortcuts import render
