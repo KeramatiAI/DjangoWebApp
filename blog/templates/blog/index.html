@@ -14,18 +14,17 @@
 
     <section id="welcome">
         <header>
-            <img src="{% static 'blog/images/davoud.jpg' %}" alt="Davoud Keramati - Author Of This blog">
-            <h2>My Blog Project</h2>
+            <img src="{% static 'blog/images/master.jpg' %}" alt="Toplearn - Author Of This blog">
+            <h2>Toplearn blog project</h2>
         </header>
-        <p>Hi. My Name Is Davoud Keramati, I Am A Teacher</p>
+        <p>Hi, My name is mohammad, Im a Teacher in Toplearn</p>
     </section>
 
     <section id="latest-posts">
         <h2>Latest Posts</h2>
         <ul>
             {% for post in latest_posts %}
-                <p>{{ post.title }}</p>
-            	{% include 'blog/includes/post.html' %}
+                {% include 'blog/includes/post.html' %}
             {% endfor %}
         </ul>
     </section>

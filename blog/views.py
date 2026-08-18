@@ -8,7 +8,7 @@ all_posts = [
         'author': 'Mohammad Ordookhani',
         'image': 'django.png',
         'date': date(2021, 4, 5),
-        'short_description': 'this is Django Course from zero to hero',
+        'short_description': 'this is django course in toplearn from zero to hero',
         'content': """
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad aliquid dicta, eius eos eum eveniet
             perspiciatis quod soluta veritatis? Alias atque ducimus facere odit pariatur! Alias, aspernatur consequuntur
@@ -21,9 +21,26 @@ all_posts = [
         'author': 'Mohammad Ordookhani',
         'image': 'python.png',
         'date': date(2021, 6, 3),
-        'short_description': 'this is Python Course from zero to hero',
+        'short_description': 'this is django course in toplearn from zero to hero',
         'content': """
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad aliquid dicta, eius eos eum eveniet
+            perspiciatis quod soluta veritatis? Alias atque ducimus facere odit pariatur! 
+            Alias, aspernatur consequuntur
+            deleniti est fugit officiis porro quia saepe tenetur, veniam veritatis voluptatem voluptatum?
+             Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+             Ad aliquid dicta, eius eos eum eveniet
+            perspiciatis quod soluta veritatis? Alias atque ducimus facere odit pariatur! Alias, aspernatur consequuntur
+            deleniti est fugit officiis porro quia saepe tenetur, veniam veritatis voluptatem voluptatum?
+             Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+             Ad aliquid dicta, eius eos eum eveniet
+            perspiciatis quod soluta veritatis? Alias atque ducimus facere odit pariatur! Alias, aspernatur consequuntur
+            deleniti est fugit officiis porro quia saepe tenetur, veniam veritatis voluptatem voluptatum?
+             Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+             Ad aliquid dicta, eius eos eum eveniet
+            perspiciatis quod soluta veritatis? Alias atque ducimus facere odit pariatur! Alias, aspernatur consequuntur
+            deleniti est fugit officiis porro quia saepe tenetur, veniam veritatis voluptatem voluptatum?
+             Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+            Ad aliquid dicta, eius eos eum eveniet
             perspiciatis quod soluta veritatis? Alias atque ducimus facere odit pariatur! Alias, aspernatur consequuntur
             deleniti est fugit officiis porro quia saepe tenetur, veniam veritatis voluptatem voluptatum?
         """
@@ -34,7 +51,7 @@ all_posts = [
         'author': 'Mohammad Ordookhani',
         'image': 'ml.png',
         'date': date(2021, 3, 1),
-        'short_description': 'this is Machine Learning Course from zero to hero',
+        'short_description': 'this is django course in toplearn from zero to hero',
         'content': """
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad aliquid dicta, eius eos eum eveniet
             perspiciatis quod soluta veritatis? Alias atque ducimus facere odit pariatur! Alias, aspernatur consequuntur
@@ -42,6 +59,7 @@ all_posts = [
         """
     },
 ]
+
 
 def get_date(post):
     return post['date']
@@ -56,10 +74,13 @@ def index(request):
 
 
 def posts(request):
-    return render(request, 'blog/all-posts.html')
+    return render(request, 'blog/all-posts.html', {
+        'all_posts': all_posts
+    })
 
 
 def single_post(request, slug):
-    return render(request, 'blog/post-detail.html')
-
-from django.shortcuts import render
+    post = next(post for post in all_posts if post['slug'] == slug)
+    return render(request, 'blog/post-detail.html', {
+        'post': post
+    })
